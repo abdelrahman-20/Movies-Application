@@ -8,8 +8,8 @@ import Navbar from "./components/Navbar";
 import { MovieProvider } from "./contexts/MovieContext";
 
 function App() {
-  const [count, setCount] = useState(0);
-  const movie = { url: "http", title: "Fast X", release_date: "2024" };
+  // const [count, setCount] = useState(0);
+  // const movie = { url: "http", title: "Fast X", release_date: "2024" };
 
   return (
     <MovieProvider>
